@@ -1,0 +1,172 @@
+@import 'tailwindcss';
+
+@font-face {
+	font-family: 'Overpass Variable';
+	font-weight: 100 900;
+	font-display: swap;
+	src: url('@fontsource-variable/overpass/files/overpass-latin-wght-normal.woff2') format('woff2');
+}
+
+@font-face {
+	font-family: 'Overpass Fallback';
+	src: local('Arial'), local('ArialMT');
+	ascent-override: 87.6708%;
+	descent-override: 38.0271%;
+	line-gap-override: 0%;
+	size-adjust: 100.7176%;
+}
+
+:root {
+	color-scheme: light dark;
+	--paper: light-dark(#ffffff, #10131a);
+	--ink: light-dark(#14171f, #f1f3f7);
+	--soft: light-dark(#555c69, #a9b1c0);
+	--rule: light-dark(#d9dde4, #2f3643);
+	--panel: light-dark(#f3f5f8, #191e28);
+	--blue: light-dark(#1f4fd8, #6d95ff);
+	--red: light-dark(#c8351d, #ff7a62);
+	--green: light-dark(#0a7a50, #3ecb93);
+}
+
+:root[data-theme='light'] {
+	color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+	color-scheme: dark;
+}
+
+@theme inline {
+	--font-sans: 'Overpass Variable', 'Overpass Fallback', Arial, sans-serif;
+	--color-paper: var(--paper);
+	--color-ink: var(--ink);
+	--color-soft: var(--soft);
+	--color-rule: var(--rule);
+	--color-panel: var(--panel);
+	--color-blue: var(--blue);
+	--color-red: var(--red);
+	--color-green: var(--green);
+	--color-band-blue: #1f4fd8;
+	--color-band-red: #b5301b;
+	--color-band-green: #0a6b48;
+}
+
+@layer base {
+	html {
+		scroll-padding-top: 1.5rem;
+	}
+
+	body {
+		overflow-x: clip;
+		background: var(--paper);
+		color: var(--ink);
+		font-size: 1.0625rem;
+		line-height: 1.6;
+	}
+
+	h1,
+	h2,
+	h3 {
+		font-weight: 900;
+		letter-spacing: -0.015em;
+		line-height: 1.1;
+		text-wrap: balance;
+	}
+
+	:focus-visible {
+		outline: 3px solid var(--blue);
+		outline-offset: 3px;
+		border-radius: 4px;
+	}
+
+	@media (prefers-reduced-motion: no-preference) {
+		html {
+			scroll-behavior: smooth;
+		}
+	}
+}
+
+@utility wrap {
+	width: 100%;
+	max-width: 77.5rem;
+	margin-inline: auto;
+	padding-inline: max(5vw, 1.125rem);
+}
+
+@utility pill {
+	display: inline-flex;
+	align-items: center;
+	min-height: 2.875rem;
+	padding: 0.5rem 1.25rem;
+	border: 2px solid currentColor;
+	border-radius: 999px;
+	font-weight: 700;
+	line-height: 1.25;
+	text-decoration: none;
+	transition:
+		background-color 0.15s,
+		color 0.15s;
+}
+
+@utility pill-solid {
+	border-color: var(--ink);
+	background: var(--ink);
+	color: var(--paper);
+}
+
+@utility band {
+	color: #ffffff;
+
+	& :focus-visible {
+		outline-color: #ffffff;
+	}
+}
+
+@utility text-link {
+	font-weight: 700;
+	text-decoration: underline;
+	text-decoration-thickness: 2px;
+	text-underline-offset: 0.2em;
+}
+
+@layer components {
+	.only-dark {
+		display: none;
+	}
+
+	@media (prefers-color-scheme: dark) {
+		:root:not([data-theme='light']) .only-light {
+			display: none;
+		}
+
+		:root:not([data-theme='light']) .only-dark {
+			display: block;
+		}
+	}
+
+	:root[data-theme='dark'] .only-light {
+		display: none;
+	}
+
+	:root[data-theme='dark'] .only-dark {
+		display: block;
+	}
+
+	.prose {
+		max-width: 66ch;
+
+		& > * + *:not(li) {
+			margin-top: 1rem;
+		}
+
+		& a {
+			font-weight: 700;
+			text-decoration: underline;
+			text-underline-offset: 0.2em;
+		}
+
+		& code {
+			font-size: 0.9em;
+		}
+	}
+}

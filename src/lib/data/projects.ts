@@ -1,0 +1,53 @@
+export type LineColor = 'blue' | 'red' | 'green';
+
+export type Project = {
+	slug: string;
+	name: string;
+	color: LineColor;
+	summary: string;
+	stack: string;
+	code: string;
+	demo?: { url: string; note: string };
+	previous?: string;
+};
+
+export const tradework: Project = {
+	slug: 'tradework',
+	name: 'TradeWork',
+	color: 'blue',
+	summary:
+		'A marketplace where homeowners post jobs and tradespeople bid on them. One codebase runs on iPhone, Android and the web.',
+	stack: 'C#, ASP.NET Core, React Native, PostgreSQL, Redis, Docker',
+	code: 'https://github.com/benztranwot/TradeWork',
+	demo: {
+		url: 'https://delightful-mushroom-02b1deb10.8.azurestaticapps.net',
+		note: 'The free server sleeps when idle, so the demo can take about a minute to wake up.'
+	}
+};
+
+export const clinic: Project = {
+	slug: 'clinic-management',
+	name: 'Clinic Management',
+	color: 'red',
+	summary:
+		'Referrals, booking and provider calendars for patients, front desk staff and providers. Two people can’t book the same slot, even at the same moment.',
+	stack: 'C#, ASP.NET Core, React, TypeScript, SQL Server, Auth0',
+	code: 'https://github.com/benztranwot/clinic-management-system',
+	demo: {
+		url: 'https://clinic-management-system-6phk.onrender.com',
+		note: 'All records are fictional. The free demo can take about a minute to wake up.'
+	}
+};
+
+export const portfolio: Project = {
+	slug: 'portfolio',
+	name: 'This website',
+	color: 'green',
+	summary:
+		'My 2023 portfolio, rebuilt from the ground up. Every page is ready-made HTML, so it no longer depends on a content service.',
+	stack: 'SvelteKit, TypeScript, Tailwind CSS, Playwright',
+	code: 'https://github.com/benztranwot/portfolio',
+	previous: 'https://benz-tran-tech.vercel.app'
+};
+
+export const projects = [tradework, clinic, portfolio];

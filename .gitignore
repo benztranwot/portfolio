@@ -1,0 +1,14 @@
+node_modules
+/.svelte-kit
+/.vercel
+/build
+/test-results
+/playwright-report
+
+.DS_Store
+Thumbs.db
+
+env
+.env
+.env.*
+!.env.example
