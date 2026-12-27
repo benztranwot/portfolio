@@ -117,9 +117,8 @@
 				89 on a phone, and all five pages here score 100.
 			</p>
 			<p>
-				These are medians of three runs with Lighthouse 13.9 on December 27, 2026. The old site was
-				measured live and this one as a production build on my computer, so the paint time isn’t a
-				perfect comparison.
+				These are medians of three runs with Lighthouse 13.9 on December 27, 2026. Both sites were
+				measured live on Vercel.
 			</p>
 		</div>
 	</Stop>
