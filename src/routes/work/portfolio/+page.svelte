@@ -49,7 +49,7 @@
 					class="h-auto w-full rounded-lg border-2 border-rule"
 					src={oldHome}
 					sizes="(min-width: 80rem) 420px, (min-width: 64rem) 65vw, 90vw"
-					alt="The old home page with a round picture inside a ring of technology logos"
+					alt="The old home page, with a round drawing inside a ring of technology logos"
 					loading="lazy"
 				/>
 				<figcaption class="mt-3 text-[0.9375rem] text-soft">
