@@ -61,7 +61,7 @@
 		{
 			value: 'About 6 s',
 			title: 'to restore service after the database is killed',
-			text: 'A script promotes a standby database. In three tests, no confirmed write was lost. Starting the script is still manual, so the time to notice the failure comes on top.'
+			text: 'A script promotes a standby database. In three tests, no confirmed write was lost. About 4% of requests failed during each 52-second test. Starting the script is still manual, so the time to notice the failure comes on top.'
 		},
 		{
 			value: '30 minutes',
