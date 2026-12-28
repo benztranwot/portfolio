@@ -50,7 +50,7 @@
 <Seo
 	title="Clinic Management case study | Quan Tran"
 	description="A clinic scheduling app where patients, front desk staff and providers each get their own view, and every demo visitor gets a private copy of the data."
-	image="clinic-management"
+	image="clinic-three-roles"
 	imageAlt="Clinic Management: one app, three roles"
 />
 
