@@ -40,7 +40,7 @@ export const clinic: Project = {
 	name: 'Clinic Management',
 	color: 'red',
 	summary:
-		'Referrals, booking and provider calendars for patients, front desk staff and providers. Two people can’t book the same slot, even at the same moment.',
+		'Referrals, booking and provider calendars in one app. Patients, front desk staff and providers each get their own view, with permissions checked on the server.',
 	stack: 'C#, ASP.NET Core, React, TypeScript, SQL Server, Auth0',
 	code: 'https://github.com/benztranwot/clinic-management-system',
 	demo: {

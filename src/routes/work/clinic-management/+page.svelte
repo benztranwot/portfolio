@@ -49,15 +49,15 @@
 
 <Seo
 	title="Clinic Management case study | Quan Tran"
-	description="A clinic scheduling app that stops double bookings with a calendar lock and gives every demo visitor a private copy of the data."
+	description="A clinic scheduling app where patients, front desk staff and providers each get their own view, and every demo visitor gets a private copy of the data."
 	image="clinic-management"
-	imageAlt="Clinic Management: two requests for one slot, one booking"
+	imageAlt="Clinic Management: one app, three roles"
 />
 
 <CaseStudy
 	project={clinic}
-	heading="Clinic scheduling without double bookings"
-	intro="Booking a visit sounds easy until two people want the same time slot. Patients, front desk staff and providers each get their own view of the same visits, and the app keeps their changes from colliding."
+	heading="One app, three roles"
+	intro="A clinic visit involves a patient, the front desk and a provider. Each of them gets their own view of the same visit, and the server checks what they’re allowed to see and change."
 	{stops}
 >
 	<Stop id="problem" title="The problem">

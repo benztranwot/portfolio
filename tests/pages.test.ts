@@ -4,7 +4,7 @@ import { expect, test } from '@playwright/test';
 const pages = [
 	{ path: '/', heading: 'Full-stack software engineer who measures what slows apps down' },
 	{ path: '/work/tradework', heading: 'A marketplace, tested until it broke' },
-	{ path: '/work/clinic-management', heading: 'Clinic scheduling without double bookings' },
+	{ path: '/work/clinic-management', heading: 'One app, three roles' },
 	{ path: '/work/portfolio', heading: 'Rebuilding my 2023 portfolio' },
 	{ path: '/archive', heading: 'Earlier work' }
 ];
