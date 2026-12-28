@@ -1,5 +1,6 @@
 <script lang="ts">
 	import benzShop from '#lib/assets/archive/benz-shop.png?w=720;480&enhanced';
+	import doggoHood from '#lib/assets/archive/doggo-hood.png?w=720;480&enhanced';
 	import kanbanBoard from '#lib/assets/archive/kanban-board.png?w=720;480&enhanced';
 	import yelpCamp from '#lib/assets/archive/yelpcamp.png?w=720;480&enhanced';
 	import Seo from '#lib/components/Seo.svelte';
@@ -17,11 +18,20 @@
 		{
 			name: 'Benz Shop',
 			stack: 'Next.js, Stripe, Contentful, GraphQL, 2023',
-			text: 'A small online shop with a cart, a Stripe checkout and products managed in Contentful.',
+			text: 'A small online shop with a cart, a Stripe checkout in test mode and products managed in Contentful.',
 			code: `${github}/benz-shop`,
 			demo: 'https://benz-shop.vercel.app/',
 			image: benzShop,
 			alt: 'Benz Shop home page with a sale banner and products'
+		},
+		{
+			name: 'Doggo Hood',
+			stack: 'Gatsby, React, Contentful, GraphQL, 2022',
+			text: 'A friendly guide to dog breeds, adapted from a tutorial about a recipe site. The content lives in Contentful, and Gatsby turns it into a finished page for every breed and every tag.',
+			code: `${github}/doggohood`,
+			demo: 'https://benz-doggo-hood.netlify.app/',
+			image: doggoHood,
+			alt: 'Doggo Hood home page with a photo of puppies and a list of breeds'
 		},
 		{
 			name: 'Kanban Board',
@@ -31,25 +41,13 @@
 			demo: 'https://kanban-dashboard-benz.netlify.app/',
 			image: kanbanBoard,
 			alt: 'Kanban board with the columns Backlog, Progress, Complete and On Hold'
-		},
-		{
-			name: 'Chest X-ray Classifier',
-			stack: 'Python, TensorFlow, Keras, 2026',
-			text: 'A project by a team of three for our artificial intelligence class. The notebook trains a neural network to tell normal X-rays from ones with pneumonia, then compares it with a larger model that was already trained on other pictures.',
-			code: `${github}/NeuralNetworks`
-		},
-		{
-			name: 'ZIP Code Search',
-			stack: 'C++, 2025',
-			text: 'A course project by a team of three. It looks up U.S. ZIP codes in the console: a B+ tree tells if a code exists, and linked blocks hold the details.',
-			code: `${github}/Project-4-Zip-Code-Team-4`
 		}
 	];
 </script>
 
 <Seo
 	title="Earlier work | Quan Tran"
-	description="Earlier projects by Quan Tran: YelpCamp, an online shop with Stripe, a drag-and-drop board, a chest X-ray classifier and a C++ lookup with a B+ tree."
+	description="Earlier projects by Quan Tran: YelpCamp, an online shop with Stripe, a guide to dog breeds and a drag-and-drop board."
 	imageAlt="Three project lines that meet at TypeScript and GitHub Actions"
 />
 
