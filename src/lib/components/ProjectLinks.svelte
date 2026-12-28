@@ -27,5 +27,18 @@
 	</li>
 </ul>
 {#if project.demo}
+	{#if project.demo.logins}
+		<div class="mt-4 text-[0.9375rem]">
+			<p>Try the demo with one of these accounts:</p>
+			<dl class="mt-1 grid w-fit grid-cols-[auto_auto] gap-x-4">
+				{#each project.demo.logins as { role, email } (role)}
+					<dt class="capitalize">{role}</dt>
+					<dd class="font-bold">{email}</dd>
+				{/each}
+				<dt>Password</dt>
+				<dd class="font-bold">{project.demo.password}</dd>
+			</dl>
+		</div>
+	{/if}
 	<p class="mt-3 text-[0.9375rem]">{project.demo.note}</p>
 {/if}

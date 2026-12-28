@@ -87,6 +87,14 @@ test('demo links warn about the wake-up time', async ({ page }) => {
 	}
 });
 
+test('TradeWork shows demo accounts next to its demo link', async ({ page }) => {
+	for (const path of ['/', '/work/tradework']) {
+		await page.goto(path);
+		await expect(page.getByText('demo.client@example.com')).toBeVisible();
+		await expect(page.getByText('demo.pro@example.com')).toBeVisible();
+	}
+});
+
 test('the load test results are readable without JavaScript', async ({ browser }) => {
 	const context = await browser.newContext({ javaScriptEnabled: false });
 	const page = await context.newPage();

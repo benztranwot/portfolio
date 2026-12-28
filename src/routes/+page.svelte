@@ -48,9 +48,12 @@
 				<dl class="mt-6 mb-7 grid gap-4">
 					<div class="flex flex-col-reverse">
 						<dt class="text-[0.9375rem]">
-							Job feed p95: 95% of requests were at least this fast, with 50 users on the same setup
+							The most it handled before and after my fixes, in load tests on one computer with the
+							same API and database CPU limits
 						</dt>
-						<dd class="text-3xl leading-tight font-black">15.8 s down to 23 ms</dd>
+						<dd class="text-3xl leading-tight font-black">
+							From about 1,500 to 7,000 requests per second
+						</dd>
 					</div>
 					<div class="flex flex-col-reverse">
 						<dt class="text-[0.9375rem]">

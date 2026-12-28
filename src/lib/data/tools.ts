@@ -21,9 +21,7 @@ export const toolGroups: { title: string; tools: Tool[] }[] = [
 				color: '#3178c6',
 				usedIn: ['blue', 'red', 'green']
 			},
-			{ name: 'JavaScript', logo: 'javascript', color: '#d6b400', usedIn: ['earlier'] },
-			{ name: 'Python', logo: 'python', color: '#3f7cad', usedIn: ['earlier'] },
-			{ name: 'C++', logo: 'cplusplus', color: '#2a73b8', usedIn: ['earlier'] }
+			{ name: 'JavaScript', logo: 'javascript', color: '#d6b400', usedIn: ['earlier'] }
 		]
 	},
 	{
@@ -51,8 +49,7 @@ export const toolGroups: { title: string; tools: Tool[] }[] = [
 			{ name: 'PostgreSQL', logo: 'postgresql', color: '#4a7fc1', usedIn: ['blue'] },
 			{ name: 'SQL Server', logo: 'microsoftsqlserver', color: '#d0393b', usedIn: ['red'] },
 			{ name: 'Redis', logo: 'redis', color: '#e8443a', usedIn: ['blue'] },
-			{ name: 'MongoDB', logo: 'mongodb', color: '#3f9e47', usedIn: ['earlier'] },
-			{ name: 'TensorFlow', logo: 'tensorflow', color: '#f07b00', usedIn: ['earlier'] }
+			{ name: 'MongoDB', logo: 'mongodb', color: '#3f9e47', usedIn: ['earlier'] }
 		]
 	},
 	{

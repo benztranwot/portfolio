@@ -73,9 +73,9 @@
 
 <Seo
 	title="TradeWork case study | Quan Tran"
-	description="How I built a marketplace for homeowners and tradespeople, found each bottleneck with load tests, and cut job feed p95 from 15.8 s to 23 ms."
+	description="How I built a marketplace for homeowners and tradespeople, found each bottleneck with load tests, and raised throughput from about 1,500 to 7,000 requests per second."
 	image="tradework"
-	imageAlt="TradeWork: job feed p95 from 15.8 seconds to 23 milliseconds"
+	imageAlt="TradeWork: from about 1,500 to 7,000 requests per second in recorded load tests"
 />
 
 <CaseStudy

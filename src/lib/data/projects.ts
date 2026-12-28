@@ -7,7 +7,12 @@ export type Project = {
 	summary: string;
 	stack: string;
 	code: string;
-	demo?: { url: string; note: string };
+	demo?: {
+		url: string;
+		note: string;
+		logins?: { role: string; email: string }[];
+		password?: string;
+	};
 	previous?: string;
 };
 
@@ -21,7 +26,12 @@ export const tradework: Project = {
 	code: 'https://github.com/benztranwot/TradeWork',
 	demo: {
 		url: 'https://delightful-mushroom-02b1deb10.8.azurestaticapps.net',
-		note: 'The free server sleeps when idle, so the demo can take about a minute to wake up.'
+		note: 'The free server sleeps when idle, so the demo can take about a minute to wake up.',
+		logins: [
+			{ role: 'client', email: 'demo.client@example.com' },
+			{ role: 'pro', email: 'demo.pro@example.com' }
+		],
+		password: 'hashed123456'
 	}
 };
 
@@ -35,7 +45,7 @@ export const clinic: Project = {
 	code: 'https://github.com/benztranwot/clinic-management-system',
 	demo: {
 		url: 'https://clinic-management-system-6phk.onrender.com',
-		note: 'All records are fictional. The free demo can take about a minute to wake up.'
+		note: 'Sign up with an email address to get your own copy of the fictional records. The free demo can take about a minute to wake up.'
 	}
 };
 
