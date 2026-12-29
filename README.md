@@ -2,7 +2,7 @@
 
 My portfolio as a full-stack software engineer, live at [quantrantech.vercel.app](https://quantrantech.vercel.app).
 
-- **Case studies** for [TradeWork](https://quantrantech.vercel.app/work/tradework), [Clinic Management](https://quantrantech.vercel.app/work/clinic-management) and [this website](https://quantrantech.vercel.app/work/portfolio)
+- **Case studies** for [TradeWork](https://quantrantech.vercel.app/work/tradework) and [Clinic Management](https://quantrantech.vercel.app/work/clinic-management)
 - **An interactive load test** that replays recorded TradeWork results and shows how each fix moved the bottleneck
 - **Every page prerendered** as HTML, with no content service or database behind it
 

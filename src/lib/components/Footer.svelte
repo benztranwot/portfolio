@@ -33,9 +33,5 @@
 			<ContactLinks email={false} />
 		</div>
 	</div>
-	<p class="wrap pb-8 text-[0.9375rem] text-soft">
-		Built with SvelteKit and TypeScript. <a class="underline" href="/work/portfolio">
-			How this site was rebuilt
-		</a>
-	</p>
+	<p class="wrap pb-8 text-[0.9375rem] text-soft">Built with SvelteKit and TypeScript.</p>
 </footer>

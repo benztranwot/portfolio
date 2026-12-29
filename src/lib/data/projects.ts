@@ -1,7 +1,7 @@
 export type LineColor = 'blue' | 'red' | 'green';
 
 export type Project = {
-	slug: string;
+	slug?: string;
 	name: string;
 	color: LineColor;
 	summary: string;
@@ -9,11 +9,11 @@ export type Project = {
 	code: string;
 	demo?: {
 		url: string;
-		note: string;
+		label?: string;
+		note?: string;
 		logins?: { role: string; email: string }[];
 		password?: string;
 	};
-	previous?: string;
 };
 
 export const tradework: Project = {
@@ -50,14 +50,13 @@ export const clinic: Project = {
 };
 
 export const portfolio: Project = {
-	slug: 'portfolio',
-	name: 'This website',
+	name: 'Benz Portfolio',
 	color: 'green',
 	summary:
-		'My 2023 portfolio, rebuilt from the ground up. Every page is ready-made HTML, so it no longer depends on a content service.',
-	stack: 'SvelteKit, TypeScript, Tailwind CSS, Playwright',
-	code: 'https://github.com/benztranwot/portfolio',
-	previous: 'https://benz-tran-tech.vercel.app'
+		'My first portfolio, built in 2022 and 2023 while I was learning SvelteKit, and updated in 2026. It has four pages, light and dark themes and a contact form. The projects come from Hygraph through GraphQL, so I can add one without changing the code.',
+	stack: 'SvelteKit, JavaScript, Tailwind CSS, DaisyUI, Hygraph, GraphQL',
+	code: 'https://github.com/benztranwot/benz',
+	demo: { url: 'https://benz-tran-tech.vercel.app', label: 'Live site' }
 };
 
 export const projects = [tradework, clinic, portfolio];

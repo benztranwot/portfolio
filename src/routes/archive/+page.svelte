@@ -48,7 +48,7 @@
 <Seo
 	title="Earlier work | Quan Tran"
 	description="Earlier projects by Quan Tran: YelpCamp, an online shop with Stripe, a guide to dog breeds and a drag-and-drop board."
-	imageAlt="Three project lines that meet at TypeScript and GitHub Actions"
+	imageAlt="Three project lines that meet at GitHub Actions"
 />
 
 <div class="wrap pt-8 pb-16 md:pt-14 md:pb-24">

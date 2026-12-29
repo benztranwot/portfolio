@@ -2,6 +2,7 @@
 	import calendar from '#lib/assets/clinic/demo-provider-schedule.png?w=1360;900;600&enhanced';
 	import bids from '#lib/assets/tradework/compare-bids-dark.png?w=480;320&enhanced';
 	import jobs from '#lib/assets/tradework/my-jobs.png?w=480;320&enhanced';
+	import oldHome from '#lib/assets/portfolio/home.png?w=1280;900;600&enhanced';
 	import LoadTest from '#lib/components/LoadTest.svelte';
 	import Tools from '#lib/components/Tools.svelte';
 	import ContactLinks from '#lib/components/ContactLinks.svelte';
@@ -14,7 +15,7 @@
 <Seo
 	title="Quan Tran | Full-stack software engineer"
 	description="Full-stack software engineer working with C#, TypeScript and SQL. See TradeWork, Clinic Management and a load test that shows where an app slows down."
-	imageAlt="Three project lines that meet at TypeScript and GitHub Actions"
+	imageAlt="Three project lines that meet at GitHub Actions"
 />
 
 <div class="wrap pt-6 pb-12 md:pt-10">
@@ -100,13 +101,20 @@
 	</section>
 
 	<section class="bg-band-green band" aria-labelledby="portfolio">
-		<div class="wrap grid items-center gap-8 py-12 md:grid-cols-2 md:gap-16 md:py-16">
+		<div class="wrap grid items-center gap-10 py-12 md:grid-cols-2 md:gap-16 md:py-16">
 			<div>
 				<h2 id="portfolio" class="text-4xl md:text-5xl">{portfolio.name}</h2>
 				<p class="mt-3 max-w-[52ch]">{portfolio.summary}</p>
-				<p class="mt-3 font-bold">{portfolio.stack}</p>
+				<p class="mt-3 mb-7 font-bold">{portfolio.stack}</p>
+				<ProjectLinks project={portfolio} />
 			</div>
-			<div class="md:justify-self-end"><ProjectLinks project={portfolio} /></div>
+			<enhanced:img
+				class="h-auto w-full rounded-lg"
+				src={oldHome}
+				sizes="(min-width: 80rem) 600px, (min-width: 48rem) 45vw, 90vw"
+				alt="Home page of Benz Portfolio, with a drawing of me inside a ring of technology logos"
+				loading="lazy"
+			/>
 		</div>
 	</section>
 </div>

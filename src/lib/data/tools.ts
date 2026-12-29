@@ -6,7 +6,7 @@ export type Tool = { name: string; logo: string; color?: string; usedIn: UsedIn[
 export const usedInLabels: Record<UsedIn, string> = {
 	blue: 'TradeWork',
 	red: 'Clinic Management',
-	green: 'This website',
+	green: 'Benz Portfolio',
 	earlier: 'Earlier work'
 };
 
@@ -15,13 +15,8 @@ export const toolGroups: { title: string; tools: Tool[] }[] = [
 		title: 'Languages',
 		tools: [
 			{ name: 'C#', logo: 'csharp', color: '#9b4f96', usedIn: ['blue', 'red'] },
-			{
-				name: 'TypeScript',
-				logo: 'typescript',
-				color: '#3178c6',
-				usedIn: ['blue', 'red', 'green']
-			},
-			{ name: 'JavaScript', logo: 'javascript', color: '#d6b400', usedIn: ['earlier'] }
+			{ name: 'TypeScript', logo: 'typescript', color: '#3178c6', usedIn: ['blue', 'red'] },
+			{ name: 'JavaScript', logo: 'javascript', color: '#d6b400', usedIn: ['green', 'earlier'] }
 		]
 	},
 	{
@@ -40,7 +35,7 @@ export const toolGroups: { title: string; tools: Tool[] }[] = [
 			{ name: 'ASP.NET Core', logo: 'dotnet', color: '#7a5af0', usedIn: ['blue', 'red'] },
 			{ name: 'Auth0', logo: 'auth0', color: '#eb5424', usedIn: ['red'] },
 			{ name: 'Express', logo: 'express', usedIn: ['earlier'] },
-			{ name: 'GraphQL', logo: 'graphql', color: '#e10098', usedIn: ['earlier'] }
+			{ name: 'GraphQL', logo: 'graphql', color: '#e10098', usedIn: ['green', 'earlier'] }
 		]
 	},
 	{

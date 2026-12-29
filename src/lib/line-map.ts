@@ -45,8 +45,6 @@ const lines: { color: LineColor; points: Point[] }[] = [
 		color: 'green',
 		points: [
 			[0, 0.9],
-			[0.2, 0.56],
-			[0.42, 0.9],
 			[0.78, 0.9],
 			[1, 0.56]
 		]
@@ -56,20 +54,22 @@ const lines: { color: LineColor; points: Point[] }[] = [
 const labelWidth: Record<string, number> = {
 	TradeWork: 78,
 	'Clinic Management': 143,
-	'This website': 95
+	'Benz Portfolio': 108
 };
 
-const stops: { name: string; at: Point; on: LineColor[]; project?: string }[] = [
+const stops: { name: string; at: Point; on: LineColor[]; project?: string; below?: boolean }[] = [
 	{ name: 'React Native', at: [0, 0.12], on: ['blue'], project: 'TradeWork' },
 	{ name: 'React', at: [0, 0.5], on: ['red'], project: 'Clinic Management' },
-	{ name: 'SvelteKit', at: [0, 0.9], on: ['green'], project: 'This website' },
-	{ name: 'TypeScript', at: [0.2, 0.44], on: ['blue', 'red', 'green'] },
+	{ name: 'SvelteKit', at: [0, 0.9], on: ['green'], project: 'Benz Portfolio' },
+	{ name: 'TypeScript', at: [0.2, 0.44], on: ['blue', 'red'], below: true },
+	{ name: 'DaisyUI', at: [0.3, 0.9], on: ['green'] },
 	{ name: 'ASP.NET Core', at: [0.4, 0.3], on: ['blue', 'red'] },
 	{ name: 'PostgreSQL', at: [0.6, 0.1], on: ['blue'] },
 	{ name: 'SQL Server', at: [0.6, 0.5], on: ['red'] },
+	{ name: 'GraphQL', at: [0.6, 0.9], on: ['green'] },
 	{ name: 'Redis', at: [0.78, 0.1], on: ['blue'] },
 	{ name: 'Auth0', at: [0.78, 0.5], on: ['red'] },
-	{ name: 'Playwright', at: [0.78, 0.9], on: ['green'] },
+	{ name: 'Hygraph', at: [0.78, 0.9], on: ['green'] },
 	{ name: 'GitHub Actions', at: [1, 0.44], on: ['blue', 'red', 'green'] }
 ];
 
@@ -103,7 +103,7 @@ export function buildLineMap(orientation: Orientation): LineMap {
 		return { color, path };
 	});
 
-	const stations = stops.map(({ name, at, on, project }): MapStation => {
+	const stations = stops.map(({ name, at, on, project, below }): MapStation => {
 		const shared = on.length > 1;
 		const spread = shared ? (on.length - 1) * gap * frame.span + 18 : 16;
 		const peers = stops.filter((stop) => stop.at[0] === at[0]);
@@ -123,8 +123,7 @@ export function buildLineMap(orientation: Orientation): LineMap {
 		if (at[0] === 0) return { ...base, label: { x: x - 20, y: y - 3, anchor: 'end', shift: 0 } };
 		if (at[0] === 1)
 			return { ...base, label: { x: x + 20, y: y + height / 2 - 3, anchor: 'start', shift: 0 } };
-		if (on.length === 3)
-			return { ...base, label: { x, y: y + height + 16, anchor: 'middle', shift: 0 } };
+		if (below) return { ...base, label: { x, y: y + height + 16, anchor: 'middle', shift: 0 } };
 		return { ...base, label: { x, y: y - 20, anchor: 'middle', shift: 0 } };
 	});
 

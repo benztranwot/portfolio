@@ -6,7 +6,7 @@
 		{ orientation: 'vertical', ...buildLineMap('vertical') }
 	];
 	const label =
-		'Map of my three projects as transit lines. TradeWork: React Native, TypeScript, ASP.NET Core, PostgreSQL, Redis and GitHub Actions. Clinic Management: React, TypeScript, ASP.NET Core, SQL Server, Auth0 and GitHub Actions. This website: SvelteKit, TypeScript, Playwright and GitHub Actions.';
+		'Map of my three projects as transit lines. TradeWork: React Native, TypeScript, ASP.NET Core, PostgreSQL, Redis and GitHub Actions. Clinic Management: React, TypeScript, ASP.NET Core, SQL Server, Auth0 and GitHub Actions. Benz Portfolio: SvelteKit, DaisyUI, GraphQL, Hygraph and GitHub Actions.';
 </script>
 
 {#each maps as { orientation, width, height, lines, stations } (orientation)}

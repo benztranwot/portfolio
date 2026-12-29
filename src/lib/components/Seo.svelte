@@ -5,7 +5,7 @@
 	let {
 		title,
 		description,
-		image = 'home',
+		image = 'three-projects',
 		imageAlt
 	}: { title: string; description: string; image?: string; imageAlt: string } = $props();
 

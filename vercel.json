@@ -3,7 +3,8 @@
 	"redirects": [
 		{ "source": "/work", "destination": "/#work", "permanent": true },
 		{ "source": "/expertise", "destination": "/", "permanent": true },
-		{ "source": "/contact", "destination": "/#contact", "permanent": true }
+		{ "source": "/contact", "destination": "/#contact", "permanent": true },
+		{ "source": "/work/portfolio", "destination": "/#portfolio", "permanent": false }
 	],
 	"headers": [
 		{
